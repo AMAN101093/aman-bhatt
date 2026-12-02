@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aman Bhatt — Product Developer & System Designer</title>
+<title>Aman Bhatt — Product Designer · AI-First Builder</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet">
@@ -190,6 +190,7 @@
     color: var(--text-muted);
     margin-bottom: 1.5rem;
   }
+  .hero-roles .role-main { color: var(--text); }
   .hero-roles .role-sep { color: var(--amber); opacity: 0.6; font-weight: 400; }
   .hero-contact-info {
     display: flex;
@@ -365,7 +366,6 @@
 
   /* PROJECTS */
   #projects { padding: 8rem 3rem; max-width: 1200px; margin: 0 auto; }
-  #redesign { padding: 2rem 3rem 8rem; max-width: 1200px; margin: 0 auto; }
   .projects-grid { display: flex; flex-direction: column; gap: 1.5rem; }
 
   .project-card {
@@ -413,8 +413,11 @@
   .badge-collab { background: rgba(127,119,221,0.12); color: #AFA9EC; border: 1px solid rgba(127,119,221,0.25); }
   .badge-progress { background: rgba(127,119,221,0.12); color: #AFA9EC; border: 1px solid rgba(127,119,221,0.25); }
   .badge-completed { background: rgba(99,153,34,0.12); color: #97C459; border: 1px solid rgba(99,153,34,0.25); }
+  .badge-completed::before { content: '✓'; font-size: 0.7rem; }
   .badge-assignment { background: rgba(127,119,221,0.12); color: #AFA9EC; border: 1px solid rgba(127,119,221,0.25); }
   .badge-assignment::before { content: ''; width: 5px; height: 5px; background: #AFA9EC; border-radius: 50%; }
+  .badge-design { background: rgba(239,159,39,0.1); color: var(--amber); border: 1px solid var(--border-amber); }
+  .badge-design::before { content: ''; width: 5px; height: 5px; background: var(--amber); border-radius: 50%; }
 
   .project-num { font-family: 'Syne', sans-serif; font-size: 0.7rem; color: var(--text-dim); letter-spacing: 0.1em; margin-bottom: 0.75rem; }
   .project-title {
@@ -587,7 +590,7 @@
   @media (max-width: 768px) {
     nav { padding: 1rem 1.5rem; }
     .nav-links { gap: 1.25rem; }
-    #hero, #about, #skills, #projects, #redesign, #contact, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
+    #hero, #about, #skills, #projects, #contact, footer { padding-left: 1.5rem; padding-right: 1.5rem; }
     #about { grid-template-columns: 1fr; gap: 3rem; }
     .project-card { grid-template-columns: 1fr; }
     .project-actions { align-items: flex-start; flex-direction: row; flex-wrap: wrap; }
@@ -608,7 +611,6 @@
   <ul class="nav-links">
     <li><a href="#about">About</a></li>
     <li><a href="#projects">Projects</a></li>
-    <li><a href="#redesign">Redesign</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
@@ -815,7 +817,7 @@
         Aman<br><span>Bhatt.</span>
       </h1>
       <div class="hero-roles">
-        <span>Product Developer</span><span class="role-sep">·</span><span>System Designer</span>
+        <span class="role-main">Product Designer</span><span class="role-sep">·</span><span>AI-First Builder</span>
       </div>
       <div class="hero-contact-info">
         <a href="mailto:amanbhattx3@gmail.com" class="hero-contact-item">
@@ -831,7 +833,7 @@
           GitHub
         </a>
       </div>
-      <p class="hero-tagline">I architect, design, and ship end-to-end software products and AI systems, from system blueprints and database schemas to clean, functional interfaces.</p>
+      <p class="hero-tagline">I design intuitive user interfaces, architect clear user flows, and use AI-assisted workflows to turn Figma concepts into live, working products.</p>
       <div class="hero-cta">
         <a href="#projects" class="btn-primary">View My Work</a>
         <a href="#contact" class="btn-ghost">Let's Talk →</a>
@@ -848,38 +850,38 @@
 <section id="about">
   <div class="about-left fade-up">
     <p class="about-label">// About Me</p>
-    <h2 class="about-heading">Turning ideas into<br>working systems</h2>
-    <p class="about-text">I'm a <strong>Product Developer</strong> from Dehradun, Uttarakhand, with over a year of hands-on web development experience. I started coding during my college years and built my first production e-commerce website — <strong>Whimsy Wishes</strong> — entirely on my own, spending 3–4 months crafting every feature from scratch.</p>
-    <p class="about-text">That first project taught me more than any classroom — from payment gateway integrations to email systems, admin panels, and real user sessions. I've been building ever since.</p>
-    <p class="about-text">Currently seeking full-time <strong>Product Developer, AI Engineer, or System Designer</strong> roles (remote or on-site).</p>
+    <h2 class="about-heading">Designing products,<br>shipping them live</h2>
+    <p class="about-text">I'm a <strong>Product Designer</strong> from Dehradun, Uttarakhand, with over a year of hands-on experience designing and shipping web products. My strength is the full picture: <strong>visual design, product thinking, and clear system flows</strong>, taken from a Figma concept all the way to a live MVP.</p>
+    <p class="about-text">I use <strong>rapid AI prototyping</strong> to move quickly from idea to working product. My first production e-commerce site, <strong>Whimsy Wishes</strong>, taught me what real users need, from checkout and payment flows to email notifications and admin tools. I've applied that thinking to every product since.</p>
+    <p class="about-text">Currently seeking full-time <strong>Product Designer, AI Prototyper, or Founding Designer</strong> roles (remote or on-site).</p>
   </div>
   <div class="about-right fade-up">
     <div class="stat-card">
       <div class="stat-icon">🚀</div>
       <div>
-        <div class="stat-num">1+</div>
-        <div class="stat-label">Year of development experience</div>
+        <div class="stat-num">6+</div>
+        <div class="stat-label">Shipped Products &amp; Prototypes</div>
       </div>
     </div>
     <div class="stat-card">
-      <div class="stat-icon">🌐</div>
+      <div class="stat-icon">🎨</div>
       <div>
-        <div class="stat-num">6</div>
-        <div class="stat-label">Projects built — including AI systems and a production e-commerce site</div>
+        <div class="stat-num">End-to-End</div>
+        <div class="stat-label">UI/UX to Live MVP</div>
       </div>
     </div>
     <div class="stat-card">
-      <div class="stat-icon">🤝</div>
+      <div class="stat-icon">🤖</div>
       <div>
-        <div class="stat-num">Solo + Team</div>
-        <div class="stat-label">Independent and collaborative project experience</div>
+        <div class="stat-num">AI-Assisted</div>
+        <div class="stat-label">Design &amp; Build workflow</div>
       </div>
     </div>
     <div class="stat-card">
       <div class="stat-icon">📍</div>
       <div>
         <div class="stat-num">Dehradun</div>
-        <div class="stat-label">Uttarakhand, India — open to remote work</div>
+        <div class="stat-label">India — Open to Remote</div>
       </div>
     </div>
   </div>
@@ -894,39 +896,37 @@
     </div>
     <div class="fade-up">
       <div class="skill-group">
-        <p class="skill-group-label">Core</p>
+        <p class="skill-group-label">Design &amp; Prototyping</p>
         <div class="skills-grid">
-          <span class="skill-pill core"><span class="skill-dot"></span>System Architecture</span>
-          <span class="skill-pill core"><span class="skill-dot"></span>AI Integration / RAG</span>
-          <span class="skill-pill core"><span class="skill-dot"></span>Database Design</span>
-          <span class="skill-pill core"><span class="skill-dot"></span>REST APIs</span>
-          <span class="skill-pill core"><span class="skill-dot"></span>UI/UX Prototyping</span>
+          <span class="skill-pill core"><span class="skill-dot"></span>Figma</span>
+          <span class="skill-pill core"><span class="skill-dot"></span>UI/UX Design</span>
+          <span class="skill-pill core"><span class="skill-dot"></span>Wireframing</span>
+          <span class="skill-pill core"><span class="skill-dot"></span>User Flows</span>
+          <span class="skill-pill core"><span class="skill-dot"></span>Responsive Design</span>
+          <span class="skill-pill core"><span class="skill-dot"></span>Design Systems</span>
+          <span class="skill-pill core"><span class="skill-dot"></span>Rapid AI Prototyping</span>
         </div>
       </div>
       <div class="skill-group">
-        <p class="skill-group-label">Also Working With</p>
+        <p class="skill-group-label">Product &amp; Systems</p>
         <div class="skills-grid">
-          <span class="skill-pill"><span class="skill-dot"></span>Manual Testing</span>
-          <span class="skill-pill"><span class="skill-dot"></span>Jira</span>
-          <span class="skill-pill"><span class="skill-dot"></span>Figma</span>
-          <span class="skill-pill"><span class="skill-dot"></span>MySQL</span>
-          <span class="skill-pill"><span class="skill-dot"></span>Razorpay Integration</span>
-          <span class="skill-pill"><span class="skill-dot"></span>Email / SMTP Systems</span>
-          <span class="skill-pill"><span class="skill-dot"></span>Admin Panel Development</span>
-          <span class="skill-pill"><span class="skill-dot"></span>Role-based Auth</span>
-          <span class="skill-pill"><span class="skill-dot"></span>Responsive Design</span>
-          <span class="skill-pill"><span class="skill-dot"></span>Session Management</span>
-          <span class="skill-pill"><span class="skill-dot"></span>Vercel</span>
-          <span class="skill-pill"><span class="skill-dot"></span>Git</span>
+          <span class="skill-pill"><span class="skill-dot"></span>System Architecture</span>
+          <span class="skill-pill"><span class="skill-dot"></span>AI Integration / RAG</span>
+          <span class="skill-pill"><span class="skill-dot"></span>Role-based Auth Flows</span>
+          <span class="skill-pill"><span class="skill-dot"></span>Payment &amp; Email Workflows</span>
+          <span class="skill-pill"><span class="skill-dot"></span>Admin Dashboards</span>
         </div>
       </div>
       <div class="skill-group">
-        <p class="skill-group-label">Languages</p>
+        <p class="skill-group-label">Build &amp; Ship</p>
         <div class="skills-grid">
-          <span class="skill-pill"><span class="skill-dot"></span>PHP</span>
-          <span class="skill-pill"><span class="skill-dot"></span>JavaScript</span>
           <span class="skill-pill"><span class="skill-dot"></span>HTML5</span>
           <span class="skill-pill"><span class="skill-dot"></span>CSS3</span>
+          <span class="skill-pill"><span class="skill-dot"></span>JavaScript</span>
+          <span class="skill-pill"><span class="skill-dot"></span>PHP</span>
+          <span class="skill-pill"><span class="skill-dot"></span>MySQL</span>
+          <span class="skill-pill"><span class="skill-dot"></span>Vercel</span>
+          <span class="skill-pill"><span class="skill-dot"></span>Git</span>
         </div>
       </div>
     </div>
@@ -937,17 +937,17 @@
 <section id="projects">
   <div class="section-header fade-up">
     <p class="about-label">// Projects</p>
-    <h2 class="about-heading">Things I've built</h2>
+    <h2 class="about-heading">Things I've designed &amp; built</h2>
   </div>
   <div class="projects-grid">
 
     <!-- 01 Blaze AI -->
-    <div class="project-card featured fade-up">
+    <div class="project-card fade-up">
       <div class="project-left">
-        <div class="project-badge badge-progress">Architecture &amp; Design</div>
+        <div class="project-badge badge-progress">In Planning · System Blueprint</div>
         <div class="project-num">01 — AI Systems</div>
         <h3 class="project-title">Blaze AI</h3>
-        <p class="project-desc">An autonomous multi-agent work-execution system. A central Supervisor decomposes objectives, manages a live task dependency graph, and delegates research and verification to specialized agents. Designed with human-in-the-loop approval guardrails, selective memory retrieval, and checkpoint-based fault recovery.</p>
+        <p class="project-desc">An autonomous multi-agent work-execution system, currently an architectural blueprint. A central Supervisor decomposes objectives, manages a live task dependency graph, and delegates research and verification to specialized agents. Designed with human-in-the-loop approval guardrails, selective memory retrieval, and checkpoint-based fault recovery.</p>
         <div class="project-tags">
           <span class="project-tag">Multi-Agent Systems</span>
           <span class="project-tag">System Architecture</span>
@@ -962,11 +962,39 @@
       </div>
     </div>
 
-    <!-- 02 Interview Companion -->
-    <div class="project-card fade-up">
+    <!-- 02 ScanDrive -->
+    <div class="project-card featured fade-up">
       <div class="project-left">
-        <div class="project-badge badge-progress">In Development</div>
-        <div class="project-num">02 — AI Prototype</div>
+        <div class="project-badge badge-design">UI/UX Redesign</div>
+        <div class="project-num">02 — Redesign</div>
+        <h3 class="project-title">ScanDrive</h3>
+        <p class="project-desc">A UI/UX redesign of an existing website. I rethought the layout, hierarchy, and visual language, then delivered it as a clean, working front end you can open and explore.</p>
+        <div class="project-tags">
+          <span class="project-tag">UI/UX Redesign</span>
+          <span class="project-tag">Visual Design</span>
+          <span class="project-tag">Responsive Design</span>
+          <span class="project-tag">Assignment</span>
+        </div>
+        <div class="project-highlights">
+          <div class="highlight-item"><strong>Type</strong>Assignment</div>
+          <div class="highlight-item"><strong>Focus</strong>UI/UX redesign</div>
+          <div class="highlight-item"><strong>Status</strong>Completed &amp; live</div>
+          <div class="highlight-item"><strong>Hosting</strong>Vercel</div>
+        </div>
+      </div>
+      <div class="project-actions">
+        <a href="https://scandrive-omega.vercel.app/" target="_blank" class="project-link">
+          Visit Site
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- 03 Interview Companion -->
+    <div class="project-card featured fade-up">
+      <div class="project-left">
+        <div class="project-badge badge-completed">Working Prototype</div>
+        <div class="project-num">03 — AI Prototype</div>
         <h3 class="project-title">Interview Companion</h3>
         <p class="project-desc">A low-latency desktop assistant that parses local PDF knowledge bases and surfaces context-aware answers in real time through a lightweight overlay.</p>
         <div class="project-tags">
@@ -981,13 +1009,13 @@
       </div>
     </div>
 
-    <!-- 03 BlazePlus -->
+    <!-- 04 BlazePlus -->
     <div class="project-card featured fade-up">
       <div class="project-left">
         <div class="project-badge badge-live">Live</div>
-        <div class="project-num">03 — Internal Platform</div>
+        <div class="project-num">04 — Internal Platform</div>
         <h3 class="project-title">BlazePlus</h3>
-        <p class="project-desc">A full-stack internal employee directory and communication platform, built from the ground up in raw PHP and MySQL. Features a multi-stage admin-gated signup pipeline, role-tiered visibility rules, department transfer requests, a contact-request system for cross-role privacy, and live-updating department chat rooms with moderation — all built solo, documented daily on LinkedIn during development.</p>
+        <p class="project-desc">A full-stack internal employee directory and communication platform, designed and built from the ground up in raw PHP and MySQL. Features a multi-stage admin-gated signup pipeline, role-tiered visibility rules, department transfer requests, a contact-request system for cross-role privacy, and live-updating department chat rooms with moderation — all built solo, documented daily on LinkedIn during development.</p>
         <div class="project-tags">
           <span class="project-tag">PHP</span>
           <span class="project-tag">MySQL</span>
@@ -1014,11 +1042,11 @@
       </div>
     </div>
 
-    <!-- 04 Whimsy Wishes -->
+    <!-- 05 Whimsy Wishes -->
     <div class="project-card fade-up">
       <div class="project-left">
         <div class="project-badge badge-completed">Case Study</div>
-        <div class="project-num">04 — E-Commerce</div>
+        <div class="project-num">05 — E-Commerce</div>
         <h3 class="project-title">Whimsy Wishes</h3>
         <p class="project-desc">A full-featured e-commerce platform for handmade items. Built entirely solo over 3–4 months, this was my first production website — and one of the most ambitious learning experiences I've had. Every feature was researched, designed, and implemented from scratch.</p>
         <div class="project-tags">
@@ -1042,11 +1070,11 @@
       </div>
     </div>
 
-    <!-- 05 Darken Shadows -->
-    <div class="project-card fade-up">
+    <!-- 06 Darken Shadows -->
+    <div class="project-card featured fade-up">
       <div class="project-left">
         <div class="project-badge badge-live">Live</div>
-        <div class="project-num">05 — Service Platform</div>
+        <div class="project-num">06 — Service Platform</div>
         <h3 class="project-title">Darken Shadows</h3>
         <p class="project-desc">A swimming class booking and management platform. Users can browse and enrol into programs, while admins manage coaches, members, and bookings. Features a multi-role system with separate access for admins, coaches, and members — each with their own dashboard.</p>
         <div class="project-tags">
@@ -1072,11 +1100,11 @@
       </div>
     </div>
 
-    <!-- 06 S Collections -->
-    <div class="project-card fade-up">
+    <!-- 07 S Collections -->
+    <div class="project-card featured fade-up">
       <div class="project-left">
         <div class="project-badge badge-live">Live · Collaboration</div>
-        <div class="project-num">06 — E-Commerce</div>
+        <div class="project-num">07 — E-Commerce</div>
         <h3 class="project-title">S Collections</h3>
         <p class="project-desc">A completed e-commerce website built for a local women's clothing shop. This was a collaborative project — I handled the logic, database architecture, and backend connectivity, while my partner managed the content, product imagery, and page design.</p>
         <div class="project-tags">
@@ -1104,47 +1132,13 @@
   </div>
 </section>
 
-<!-- REDESIGNED WEBSITE -->
-<section id="redesign">
-  <div class="section-header fade-up">
-    <p class="about-label">// Redesigned Website</p>
-    <h2 class="about-heading">Redesign work</h2>
-  </div>
-  <div class="projects-grid">
-    <div class="project-card fade-up">
-      <div class="project-left">
-        <div class="project-badge badge-assignment">Assignment</div>
-        <div class="project-num">Redesign</div>
-        <h3 class="project-title">ScanDrive</h3>
-        <p class="project-desc">A redesigned website created as an assignment. The goal was to rethink the UI and layout of the original and present it as a clean, working front end.</p>
-        <div class="project-tags">
-          <span class="project-tag">Redesign</span>
-          <span class="project-tag">UI/UX</span>
-          <span class="project-tag">Assignment</span>
-        </div>
-        <div class="project-highlights">
-          <div class="highlight-item"><strong>Type</strong>Assignment</div>
-          <div class="highlight-item"><strong>Focus</strong>UI redesign</div>
-          <div class="highlight-item"><strong>Hosting</strong>Vercel</div>
-        </div>
-      </div>
-      <div class="project-actions">
-        <a href="https://scandrive-omega.vercel.app/" target="_blank" class="project-link">
-          Visit Site
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- CONTACT -->
 <section id="contact">
   <div class="contact-glow"></div>
   <div class="contact-inner fade-up">
     <p class="about-label" style="margin-bottom: 1rem;">// Get In Touch</p>
     <h2 class="contact-heading">Let's build<br>something <span>great.</span></h2>
-    <p class="contact-sub">Hiring for a product, AI, or system design role? I'd love to hear about it. Let's talk.</p>
+    <p class="contact-sub">Hiring for a Product Designer, AI Prototyper, or Founding Designer role? Let's build something great together.</p>
     <div class="contact-links">
       <a href="https://mail.google.com/mail/?view=cm&to=amanbhattx3@gmail.com" target="_blank" class="contact-link primary">
         ✉ Send Me an Email
